@@ -1,4 +1,3 @@
-"""Group 2. Select the family, settings and decision cutoff using Indian training patients."""
 import json
 import warnings
 
