@@ -1,4 +1,3 @@
-"""Group 3. Build the independent US cohort, then evaluate the frozen Indian pipeline."""
 import json
 
 import joblib
