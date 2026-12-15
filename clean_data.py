@@ -1,4 +1,3 @@
-"""Group 1. Build the adult Indian baseline cohort and a patient-level split."""
 import argparse
 import hashlib
 import json
