@@ -41,8 +41,6 @@ On Linux or macOS, create the environment with `python3.11 -m venv .venv` and us
 | 2. Train and compare | Read `02_train/lock.json` for the chosen model and cutoff, then `internal_comparison.csv` for held-out performance. |
 | 3. Validate in the US | Compare sample and weighted estimates in `03_external/external_metrics.csv`. Check `calibration.csv` for overprediction by score band. |
 
-To reuse an existing dataset folder, append `--data-dir "D:\Simple_Heart_Disease_ML\data"` to commands 1 and 3. Each stage protects existing output folders. For a new experiment, append the same fresh path, such as `--run-dir .\rerun_02`, to all three commands.
-
 Keep the data, trained models and row-level predictions local. The repository includes aggregate findings from the original study. A fresh run selects its own model and threshold.
 
 **Author** · Kulakunyi Sylvanus
