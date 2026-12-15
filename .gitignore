@@ -1,0 +1,26 @@
+# Local data and generated results
+data/
+three_stage_results/
+results/
+rerun*/
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+*.joblib
+*.pkl
+*.zip
+*.rar
+*.docx
+*.pptx
+# Python and local configuration
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
