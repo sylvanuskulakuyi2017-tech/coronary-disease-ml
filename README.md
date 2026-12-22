@@ -43,7 +43,9 @@ On Linux or macOS, create the environment with `python3.11 -m venv .venv` and us
 
 Keep the data, trained models and row-level predictions local. The repository includes aggregate findings from the original study. A fresh run selects its own model and threshold.
 
-**Author** · Kulakunyi Sylvanus
+**Declaration of AI-Assisted Research and Manuscript Preparation**
+
+The author used ChatGPT (OpenAI) to support selected aspects of code development, debugging. All AI-assisted code were independently reviewed, tested, and validated by the authors.
 
 **References**
 1. Bollepalli SC, Sahani AK, Aslam N, Mohan B, Kulkarni K, Goyal A, et al. An optimized machine learning model accurately predicts in-hospital outcomes at admission to a cardiac unit. Diagnostics (Basel). 2022;12(2):241. doi:10.3390/diagnostics12020241
