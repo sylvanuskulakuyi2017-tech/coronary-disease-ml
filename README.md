@@ -45,7 +45,7 @@ Keep the data, trained models and row-level predictions local. The repository in
 
 **Author** · Kulakunyi Sylvanus
 
-References
+**References**
 1. Bollepalli SC, Sahani AK, Aslam N, Mohan B, Kulkarni K, Goyal A, et al. An optimized machine learning model accurately predicts in-hospital outcomes at admission to a cardiac unit. Diagnostics (Basel). 2022;12(2):241. doi:10.3390/diagnostics12020241
 2. Sahani AK. Hospital Admissions Data: two-year hospital admissions and discharge data from Hero DMC Heart Institute [dataset]. Kaggle; [cited 2026 Dec 2]. Available from: https://www.kaggle.com/datasets/ashishsahani/hospital-admissions-data
 3. Centers for Disease Control and Prevention. National Health and Nutrition Examination Survey, 2013–2014 [dataset]. Kaggle; [cited 2026 Dec 2]. Available from: https://www.kaggle.com/datasets/cdc/national-health-and-nutrition-examination-survey
