@@ -44,3 +44,13 @@ On Linux or macOS, create the environment with `python3.11 -m venv .venv` and us
 Keep the data, trained models and row-level predictions local. The repository includes aggregate findings from the original study. A fresh run selects its own model and threshold.
 
 **Author** · Kulakunyi Sylvanus
+
+References
+1. Bollepalli SC, Sahani AK, Aslam N, Mohan B, Kulkarni K, Goyal A, et al. An optimized machine learning model accurately predicts in-hospital outcomes at admission to a cardiac unit. Diagnostics (Basel). 2022;12(2):241. doi:10.3390/diagnostics12020241
+2. Sahani AK. Hospital Admissions Data: two-year hospital admissions and discharge data from Hero DMC Heart Institute [dataset]. Kaggle; [cited 2026 Dec 2]. Available from: https://www.kaggle.com/datasets/ashishsahani/hospital-admissions-data
+3. Centers for Disease Control and Prevention. National Health and Nutrition Examination Survey, 2013–2014 [dataset]. Kaggle; [cited 2026 Dec 2]. Available from: https://www.kaggle.com/datasets/cdc/national-health-and-nutrition-examination-survey
+4. Debray TPA, Vergouwe Y, Koffijberg H, Nieboer D, Steyerberg EW, Moons KGM. A new framework to enhance the interpretation of external validation studies of clinical prediction models. J Clin Epidemiol. 2015;68(3):279–89.
+5. Steyerberg EW, Vergouwe Y. Towards better clinical prediction models: seven steps for development and an ABCD for validation. Eur Heart J. 2014;35(29):1925–31.
+6. Collins GS, Moons KGM, Dhiman P, Riley RD, Beam AL, Van Calster B, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ. 2024;385:e078378.
+7. Van Calster B, McLernon DJ, van Smeden M, Wynants L, Steyerberg EW. Calibration: the Achilles heel of predictive analytics. BMC Med. 2019;17:230.
+
